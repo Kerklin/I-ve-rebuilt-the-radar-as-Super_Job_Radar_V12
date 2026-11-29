@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 07:34 UTC",
+ "updated": "2026-11-29 20:36 UTC",
  "jobs": [
   {
    "title": "Senior Manager, Transformation Project Management - FMS SaaS",
@@ -1215,22 +1215,23 @@
    "old_data": false
   },
   {
-   "title": "Research, Evaluation, Learning and Business Insight (REL&BI) Coordinator - (National candidate only)",
-   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15971/",
-   "source": "Save the Children",
-   "origin": "Save the Children",
-   "score": 50,
-   "track": "project_management",
+   "title": "Senior Renewable Energy Engineer",
+   "link": "https://careers.un.org/jobSearchDescription/289214?language=en",
+   "source": "UN Careers",
+   "origin": "UN Careers",
+   "score": 55,
+   "track": "construction",
    "reasons": [
-    "coordinator",
-    "implementation",
-    "planning"
+    "engineer",
+    "works",
+    "supply",
+    "+senior"
    ],
-   "deadline": "2026-11-29",
+   "deadline": "2026-12-12",
    "status": "OK",
    "why": "no blocker found",
-   "snippet": "Cambodia Role Purpose The Research, Evaluation, Learning and Business Insight (REL&BI) Coordinator leads the design, implementation, analysis and quality assurance of social research and evaluations across Save the Children Cambodia. The role generates credible evidence through quantitative, qualita",
-   "first_seen": "2026-11-16",
+   "snippet": "Level : Job ID : 289214 Job Network : Logistics, Transportation and Supply Chain Job Family : Engineering Department/Office : United Nations Relief and Works Agency (UNRWA) Duty Station : HQ Amman Staffing Exercise : undefined Posted Date : 11/29/2026 00:00:00 AM (New York time) Deadline : 12/12/202",
+   "first_seen": "2026-11-29",
    "old_data": false
   },
   {
@@ -2760,29 +2761,6 @@
    "old_data": false
   },
   {
-   "title": "Programme Officer (Durable Solutions), NO-2, Temporary Position, Kabul, Afghanistan, #00139135, 364 days",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597068",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 65,
-   "track": "project_management",
-   "reasons": [
-    "building",
-    "works",
-    "coordinator",
-    "implementation",
-    "monitoring",
-    "planning",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-18",
-   "old_data": false
-  },
-  {
    "title": "Senior Project Manager (Infrastructure)",
    "link": "https://careers.unops.org/careersmarketplace/JobDetail/4959",
    "source": "UNOPS",
@@ -2856,25 +2834,6 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Closing today: Senior Project Manager (Infrastructure) UNOPS - United Nations Office for Project Services Damascus ICS 11",
    "first_seen": "2026-11-19",
-   "old_data": false
-  },
-  {
-   "title": "Senior Coordinator - BER (Building Extension & Renovation) Programme Interpol Lyon 3",
-   "link": "https://www.impactpool.org/jobs/1250523",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 65,
-   "track": "construction",
-   "reasons": [
-    "building",
-    "coordinator",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Senior Coordinator - BER (Building Extension & Renovation) Programme Interpol Lyon 3",
-   "first_seen": "2026-11-28",
    "old_data": false
   },
   {
@@ -3855,26 +3814,6 @@
     "+remote",
     "+p-4",
     "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-17",
-   "old_data": false
-  },
-  {
-   "title": "New Consultancy-Health Nutrition Development Monitoring Framework, 4months, remote, Ulaanbaatar, Mongolia",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597018",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 50,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "monitoring",
-    "+remote",
-    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -5004,24 +4943,6 @@
    "old_data": false
   },
   {
-   "title": "National Project Coordinator",
-   "link": "https://www.devex.com/jobs/national-project-coordinator-1476515",
-   "source": "Devex",
-   "origin": "Devex",
-   "score": 35,
-   "track": "project_management",
-   "reasons": [
-    "project coordinator",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Philippines | East Asia and Pacific Senior-level",
-   "first_seen": "2026-11-28",
-   "old_data": false
-  },
-  {
    "title": "Appel à candidatures pour opportunités futures: Project Manager",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15537/",
    "source": "Save the Children",
@@ -6082,6 +6003,23 @@
    "old_data": false
   },
   {
+   "title": "Local Consultant to Develop an ICT Infrastructure for MMS",
+   "link": "https://www.devex.com/jobs/local-consultant-to-develop-an-ict-infrastructure-for-mms-1476548",
+   "source": "Devex",
+   "origin": "Devex",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "infrastructure"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Maldives | South Asia Mid-level",
+   "first_seen": "2026-11-29",
+   "old_data": false
+  },
+  {
    "title": "Advanced Support (Escalation) Engineer (m/ž)",
    "link": "https://posao.klix.ba/oglasi/advanced-support-escalation-engineer-mz-logika/11168",
    "source": "Klix Posao",
@@ -6100,7 +6038,7 @@
   },
   {
    "title": "Diplomirani arhitekta - dizajner enterijera",
-   "link": "https://www.mojposao.ba/posao/b16055d8-e80d-11f1-8233-42010a9c001b/diplomirani-arhitekta---dizajner-enterijera?source=search_results&jmSearchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/b16055d8-e80d-11f1-8233-42010a9c001b/diplomirani-arhitekta---dizajner-enterijera?source=search_results&jmSearchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -6117,7 +6055,7 @@
   },
   {
    "title": "Mašinski inženjer",
-   "link": "https://www.mojposao.ba/posao/8ff54d3b-e4e7-11f1-8233-42010a9c001b/masinski-inzenjer?source=search_results&jmSearchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/8ff54d3b-e4e7-11f1-8233-42010a9c001b/masinski-inzenjer?source=search_results&jmSearchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -6134,7 +6072,7 @@
   },
   {
    "title": "Inžinjer elektro održavanja (m/ž)",
-   "link": "https://www.mojposao.ba/posao/212432ca-e4f2-11f1-8233-42010a9c001b/inzinjer-elektro-odrzavanja-mz?source=search_results&jmSearchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchId=6b4e8db3-fdad-4200-a17c-868db3bbd030&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/212432ca-e4f2-11f1-8233-42010a9c001b/inzinjer-elektro-odrzavanja-mz?source=search_results&jmSearchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchId=d597b686-34bf-4fa1-bcf8-acb3a69abc65&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -6989,27 +6927,6 @@
    "old_data": false
   },
   {
-   "title": "Programme Associate, G-6, TA, #00139151 Ha Noi - Viet Nam, APR, 5 months (for Vietnamese Nationality)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597071",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 50,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "supply"
-   ],
-   "deadline": "",
-   "status": "NOT ELIGIBLE",
-   "why": "local post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-11-18",
-   "old_data": false
-  },
-  {
    "title": "Senior MEAL Associate",
    "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24068/",
    "source": "IOM",
@@ -7320,6 +7237,23 @@
    "old_data": false
   },
   {
+   "title": "SUPPLY ASSISTANT",
+   "link": "https://careers.un.org/jobSearchDescription/289344?language=en",
+   "source": "UN Careers",
+   "origin": "UN Careers",
+   "score": 30,
+   "track": "procurement_contracts",
+   "reasons": [
+    "supply"
+   ],
+   "deadline": "2026-12-05",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "Level : G-3 Job ID : 289344 Job Network : Logistics, Transportation and Supply Chain Job Family : Logistics and Supply Chain Department/Office : United Nations Interim Security Force for Abyei- created under GA resolution 1990 (2011) Duty Station : ABYEI Staffing Exercise : undefined Posted Date : 1",
+   "first_seen": "2026-11-29",
+   "old_data": false
+  },
+  {
    "title": "National Consultant for the delivery of training workshops on Alternative Low-GWP Substances and Energy Efficiency in the RAC Sector for El Salvador",
    "link": "https://careers.un.org/jobSearchDescription/288062?language=en",
    "source": "UN Careers",
@@ -7416,7 +7350,7 @@
    "status": "OK",
    "items": 121,
    "matches": 15,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7426,7 +7360,7 @@
    "status": "OK",
    "items": 33,
    "matches": 5,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7434,9 +7368,9 @@
   },
   "UN Women": {
    "status": "OK",
-   "items": 35,
+   "items": 36,
    "matches": 8,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7444,9 +7378,9 @@
   },
   "IOM": {
    "status": "OK",
-   "items": 155,
+   "items": 156,
    "matches": 20,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "fix": "",
@@ -7454,9 +7388,9 @@
   },
   "Save the Children": {
    "status": "OK",
-   "items": 97,
-   "matches": 20,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "items": 94,
+   "matches": 19,
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "hcri.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7466,7 +7400,7 @@
    "status": "OK",
    "items": 96,
    "matches": 12,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "wfp.wd3.myworkdayjobs.com",
    "fix": "",
@@ -7474,9 +7408,9 @@
   },
   "UNICEF": {
    "status": "OK",
-   "items": 202,
-   "matches": 151,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "items": 198,
+   "matches": 148,
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "fix": "",
@@ -7484,9 +7418,9 @@
   },
   "UN Careers": {
    "status": "OK",
-   "items": 447,
-   "matches": 48,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "items": 452,
+   "matches": 50,
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.un.org/jobfeed",
    "fix": "",
@@ -7496,7 +7430,7 @@
    "status": "OK",
    "items": 122,
    "matches": 46,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://rss.careers.unops.org/",
    "fix": "",
@@ -7506,7 +7440,7 @@
    "status": "OK",
    "items": 36,
    "matches": 2,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unido.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7516,7 +7450,7 @@
    "status": "OK",
    "items": 46,
    "matches": 2,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unesco.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7526,7 +7460,7 @@
    "status": "OK",
    "items": 46,
    "matches": 8,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7536,7 +7470,7 @@
    "status": "OK",
    "items": 89,
    "matches": 6,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "worldbankgroup.csod.com",
    "fix": "",
@@ -7546,7 +7480,7 @@
    "status": "OK",
    "items": 0,
    "matches": 0,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "erecruitment.eib.org",
    "fix": "",
@@ -7556,7 +7490,7 @@
    "status": "OK",
    "items": 19,
    "matches": 0,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://vacancies.osce.org/latest-jobs",
    "fix": "",
@@ -7566,7 +7500,7 @@
    "status": "OK",
    "items": 8,
    "matches": 2,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://talents.coe.int/en_GB/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "fix": "",
@@ -7577,7 +7511,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "detail": "RuntimeError: 0 job IDs on the list pages (layout changed or built by JavaScript) ",
    "fix": "Page layout changed or needs JavaScript. Open Manual; update job_link_contains or set \"off\": true.",
    "manual": "https://jobs.giz.de/index.php?ac=search_result&language=2"
@@ -7587,7 +7521,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs"
@@ -7597,7 +7531,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
@@ -7605,8 +7539,8 @@
   "Impactpool": {
    "status": "OK",
    "items": 40,
-   "matches": 28,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "matches": 27,
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.impactpool.org/search?q=construction",
    "fix": "",
@@ -7616,7 +7550,7 @@
    "status": "OK",
    "items": 20,
    "matches": 1,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.devex.com/jobs/feed.rss",
    "fix": "",
@@ -7626,7 +7560,7 @@
    "status": "OK",
    "items": 25,
    "matches": 1,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://posao.klix.ba/oglasi",
    "fix": "",
@@ -7636,7 +7570,7 @@
    "status": "OK",
    "items": 77,
    "matches": 3,
-   "last_ok": "2026-11-29 07:34 UTC",
+   "last_ok": "2026-11-29 20:36 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.mojposao.ba/pretraga-poslova?sortBy=adtype",
    "fix": "",
