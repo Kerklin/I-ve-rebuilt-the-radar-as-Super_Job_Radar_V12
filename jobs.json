@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 13:55 UTC",
+ "updated": "2026-12-23 23:03 UTC",
  "jobs": [
   {
    "title": "Project Coordinator - Digital [Open to internal and external candidates]",
@@ -522,6 +522,30 @@
    "status": "OK",
    "why": "no blocker found",
    "snippet": "Dushanbe, Tajikistan Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefi",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
+   "title": "Procurement Analyst-[Open to internal and external applicants]",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38786/",
+   "source": "UNDP",
+   "origin": "UNDP",
+   "score": 85,
+   "track": "procurement_contracts",
+   "reasons": [
+    "building",
+    "contractor",
+    "works",
+    "implementation",
+    "monitoring",
+    "procurement",
+    "bids",
+    "contracts"
+   ],
+   "deadline": "2027-01-07",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Chisinau, Republic of Moldova BACKGROUND As the United Nations lead agency on international development, UNDP works in 170 countries and territories to eradicate poverty and reduce inequality. We help countries to develop policies, leadership skills, partnering abilities, institutional capabilities,",
    "first_seen": "2026-12-23",
    "old_data": false
   },
@@ -1765,6 +1789,24 @@
    "old_data": false
   },
   {
+   "title": "Claims Admin Coordinator",
+   "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18519/",
+   "source": "Save the Children",
+   "origin": "Save the Children",
+   "score": 35,
+   "track": "project_management",
+   "reasons": [
+    "coordinator",
+    "+senior"
+   ],
+   "deadline": "2027-01-06",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Egypt TITLE: Admin claims coordinator TEAM/PROGRAMME: Program Operations, Health Team LOCATION: Cairo GRADE : 5 CONTRACT LENGTH: till 31 December 2027 CHILD SAFEGUARDING: (select only one) Level 2: either the post holder will have access to personal data about children and/or young people as part of",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
    "title": "Reporting consultant - Environment Planning and Management",
    "link": "https://careers.un.org/jobSearchDescription/290289?language=en",
    "source": "UN Careers",
@@ -2325,6 +2367,30 @@
    "old_data": false
   },
   {
+   "title": "Construction Officer (NO-1), FT, #139156, Managua – Nicaragua, LACR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597794",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 80,
+   "track": "construction",
+   "reasons": [
+    "construction",
+    "site supervision",
+    "structural",
+    "works",
+    "architecture",
+    "monitoring",
+    "planning",
+    "procurement"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
    "title": "Re-advertisement: Programme Manager (RISE), NO-4, Fixed Term Position, Nairobi, Kenya Country Office, #138446",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595819",
    "source": "UNICEF",
@@ -2412,30 +2478,6 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-17",
-   "old_data": false
-  },
-  {
-   "title": "WASH Officer (ESMP/Monitoring), NO-2, FT, #00139409, Kyiv, Ukraine",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597590",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 80,
-   "track": "construction",
-   "reasons": [
-    "building",
-    "construction",
-    "infrastructure",
-    "works",
-    "monitoring",
-    "implementation",
-    "planning",
-    "supply"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-16",
    "old_data": false
   },
   {
@@ -2531,7 +2573,7 @@
   },
   {
    "title": "Specijalista za tehničku nabavku (m/ž)/Procurement Engineer (m/f)",
-   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 80,
@@ -2829,6 +2871,28 @@
     "supply",
     "facilities management",
     "+p-3"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
+   "title": "Programme Officer (Social and Environmental Safeguarding Officer), NO-2, FT, #139415, Kyiv, Ukraine-ECAMENA",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597790",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 60,
+   "track": "construction",
+   "reasons": [
+    "infrastructure",
+    "reconstruction",
+    "rehabilitation",
+    "works",
+    "implementation",
+    "monitoring"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -3332,42 +3396,6 @@
    "old_data": false
   },
   {
-   "title": "Inženjer - Tehničar građevinarstva (m/ž)",
-   "link": "https://posao.klix.ba/oglasi/inzenjer-tehnicar-gradevinarstva-mz-e-kvadrat/11345",
-   "source": "Klix Posao",
-   "origin": "Klix Posao",
-   "score": 60,
-   "track": "construction",
-   "reasons": [
-    "građevinarstva",
-    "inženjer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Inženjer - Tehničar građevinarstva (m/ž)",
-   "first_seen": "2026-12-22",
-   "old_data": false
-  },
-  {
-   "title": "Diplomirani inženjer građevinarstva – konstrukterski smjer (m/ž)",
-   "link": "https://www.mojposao.ba/posao/2edc8331-f7b5-11f1-9e57-42010a9c001c/diplomirani-inzenjer-gradjevinarstva-konstrukterski-smjer-m-z?source=search_results&jmSearchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchSource=jobmatching",
-   "source": "MojPosao",
-   "origin": "MojPosao",
-   "score": 60,
-   "track": "construction",
-   "reasons": [
-    "građevinarstva",
-    "inženjer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Diplomirani inženjer građevinarstva – konstrukterski smjer (m/ž)",
-   "first_seen": "2026-12-23",
-   "old_data": false
-  },
-  {
    "title": "Architect / Civil Engineer Consultant – Africa",
    "link": "https://www.devex.com/jobs/architect-civil-engineer-consultant-africa-1480797",
    "source": "Devex",
@@ -3628,28 +3656,6 @@
    "old_data": false
   },
   {
-   "title": "Child Protection Officer (NO-2), TA (364 days), #131548, Mansa, Zambia-ESAR",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597571",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 55,
-   "track": "project_management",
-   "reasons": [
-    "building",
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-16",
-   "old_data": false
-  },
-  {
    "title": "Social Policy Officer (Payments) (NO-1), Fixed Term, #139406, Kyiv, Ukraine-ECAMENA",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597589",
    "source": "UNICEF",
@@ -3777,6 +3783,27 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Please note candidates who previously applied need not re-apply. All applications received are under review. UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, w",
    "first_seen": "2026-12-04",
+   "old_data": false
+  },
+  {
+   "title": "\"Re-Advertisement\": Social & Behavior Change Officer, (NO-1), FT, #00137733 , Havana – Cuba, LACR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596450",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 50,
+   "track": "construction",
+   "reasons": [
+    "building",
+    "structural",
+    "works",
+    "implementation",
+    "monitoring"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "This is a re-advertisement of the position. Those candidates who have already applied to the previous advertisement do not need to re-apply, as they are still being considered. UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill the",
+   "first_seen": "2026-12-23",
    "old_data": false
   },
   {
@@ -4635,27 +4662,6 @@
    "old_data": false
   },
   {
-   "title": "Evaluation Specialist (Impact Evaluation), P-3, TA (364 days), #00139097, Evaluation Office, Nairobi, Kenya",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597621",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 40,
-   "track": "construction",
-   "reasons": [
-    "works",
-    "implementation",
-    "+p-3",
-    "+senior",
-    "+specialist"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-16",
-   "old_data": false
-  },
-  {
    "title": "Regional Director, Eastern and Southern Africa Region (ESAR), D-2, Nairobi, Kenya",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597475",
    "source": "UNICEF",
@@ -5261,42 +5267,6 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Project Engineer HMP Stegra Boden Senior - Senior level",
    "first_seen": "2026-12-16",
-   "old_data": false
-  },
-  {
-   "title": "High Voltage Electrical Engineer Proxima Fusion Munich | Oxford Senior - Senior level",
-   "link": "https://www.impactpool.org/jobs/1250202",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 35,
-   "track": "construction",
-   "reasons": [
-    "engineer",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "High Voltage Electrical Engineer Proxima Fusion Munich | Oxford Senior - Senior level",
-   "first_seen": "2026-12-16",
-   "old_data": false
-  },
-  {
-   "title": "New job: Senior Project Manager (m/f/d) Patrizia Foundation Thimphu | Jakar Consultant - Contractors Agreement - Consultancy",
-   "link": "https://www.impactpool.org/jobs/1255143",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 35,
-   "track": "project_management",
-   "reasons": [
-    "project manager",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "New job: Senior Project Manager (m/f/d) Patrizia Foundation Thimphu | Jakar Consultant - Contractors Agreement - Consultancy",
-   "first_seen": "2026-12-22",
    "old_data": false
   },
   {
@@ -5978,6 +5948,23 @@
    "old_data": false
   },
   {
+   "title": "– Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
+   "link": "https://www.impactpool.org/jobs/1255158",
+   "source": "Impactpool",
+   "origin": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "– Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
+   "first_seen": "2026-12-22",
+   "old_data": false
+  },
+  {
    "title": "Site Engineer (Civil) UNOPS - United Nations Office for Project Services Lilongwe | Mzuzu | Blantyre | Salima ICS 08",
    "link": "https://www.impactpool.org/jobs/1252027",
    "source": "Impactpool",
@@ -5995,24 +5982,7 @@
    "old_data": false
   },
   {
-   "title": "New job: – Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1255158",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "reasons": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "New job: – Civil Engineer QA / QC / OSH Compliance Officer CTG - Committed To Good Port-au-Prince Mid - Mid level",
-   "first_seen": "2026-12-22",
-   "old_data": false
-  },
-  {
-   "title": "New job: Travailleur Horaire Technicien Shelter IOM - International Organization for Migration Congo DRC UG - Ungraded",
+   "title": "Travailleur Horaire Technicien Shelter IOM - International Organization for Migration Congo DRC UG - Ungraded",
    "link": "https://www.impactpool.org/jobs/1255178",
    "source": "Impactpool",
    "origin": "Impactpool",
@@ -6024,7 +5994,7 @@
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "New job: Travailleur Horaire Technicien Shelter IOM - International Organization for Migration Congo DRC UG - Ungraded",
+   "snippet": "Travailleur Horaire Technicien Shelter IOM - International Organization for Migration Congo DRC UG - Ungraded",
    "first_seen": "2026-12-22",
    "old_data": false
   },
@@ -6131,6 +6101,40 @@
    "old_data": false
   },
   {
+   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
+   "link": "https://www.impactpool.org/jobs/1252583",
+   "source": "Impactpool",
+   "origin": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
+   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
+   "link": "https://www.impactpool.org/jobs/1248079",
+   "source": "Impactpool",
+   "origin": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "civil engineer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
    "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
    "link": "https://www.impactpool.org/jobs/1251095",
    "source": "Impactpool",
@@ -6165,25 +6169,8 @@
    "old_data": false
   },
   {
-   "title": "Referent nabavke (m/ž)",
-   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchSource=jobmatching",
-   "source": "MojPosao",
-   "origin": "MojPosao",
-   "score": 30,
-   "track": "procurement_contracts",
-   "reasons": [
-    "nabavke"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Referent nabavke (m/ž)",
-   "first_seen": "2026-12-23",
-   "old_data": false
-  },
-  {
    "title": "Metalurg / mašinski inženjer – rukovodilac procesa topljenja i livenja (m/ž)",
-   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -6199,19 +6186,19 @@
    "old_data": false
   },
   {
-   "title": "Domar - tehničar za održavanje objekta",
-   "link": "https://www.mojposao.ba/posao/d2468c33-f943-11f1-9e57-42010a9c001c/domar-tehnicar-za-odrzavanje-objekta?source=search_results&jmSearchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchId=ea00dc90-d862-4f4d-aa98-0ffbe58532ce&searchSource=jobmatching",
+   "title": "Referent nabavke (m/ž)",
+   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchId=2d6396e4-56b9-4e65-8d5f-0e4813d0db2f&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
-   "track": "facilities",
+   "track": "procurement_contracts",
    "reasons": [
-    "održavanje"
+    "nabavke"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "Domar - tehničar za održavanje objekta",
+   "snippet": "Referent nabavke (m/ž)",
    "first_seen": "2026-12-23",
    "old_data": false
   },
@@ -6481,27 +6468,25 @@
    "old_data": false
   },
   {
-   "title": "WASH Officer (NO-2), FT, #103280, Mandalay, Myanmar – APR (Open to Myanmar nationals only)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597573",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 80,
-   "track": "project_management",
+   "title": "SENIOR SUPPLY CHAIN ASSOCIATE- G6",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24528/",
+   "source": "IOM",
+   "origin": "IOM",
+   "score": 75,
+   "track": "procurement_contracts",
    "reasons": [
-    "building",
     "works",
-    "implementation",
-    "monitoring",
-    "planning",
     "supply",
-    "water supply",
-    "facilities"
+    "procurement",
+    "facilities",
+    "maintenance",
+    "+senior"
    ],
-   "deadline": "",
+   "deadline": "2027-01-01",
    "status": "NOT ELIGIBLE",
-   "why": "to Myanmar nationals only",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-16",
+   "why": "local post outside BiH",
+   "snippet": "Bogota, Colombia Introductión Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of",
+   "first_seen": "2026-12-23",
    "old_data": false
   },
   {
@@ -7432,6 +7417,26 @@
    "old_data": false
   },
   {
+   "title": "Individual National Consultant for Systematic Reviews and Recommendation of Large-Scale Food Fortification Policies, Viet Nam",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597131",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 40,
+   "track": "project_management",
+   "reasons": [
+    "works",
+    "implementation",
+    "monitoring",
+    "supply"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-23",
+   "old_data": false
+  },
+  {
    "title": "National Project Engineer IOM - International Organization for Migration Damascus NO-C, National Professional Officer - Locally recruited position - Mid level",
    "link": "https://www.impactpool.org/jobs/1255002",
    "source": "Impactpool",
@@ -7507,26 +7512,6 @@
    "why": "local post outside BiH",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-18",
-   "old_data": false
-  },
-  {
-   "title": "Senior Digital Impact Associate (G-7), TA (364 days), #00139705, Colombo, Sri Lanka, APR, (For Sri Lankan nationals only)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597325",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 35,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "implementation",
-    "planning",
-    "+senior"
-   ],
-   "deadline": "",
-   "status": "NOT ELIGIBLE",
-   "why": "Sri Lankan nationals only",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-03",
    "old_data": false
   },
   {
@@ -7706,31 +7691,14 @@
    "snippet": "Building Technician - First Line Intervention Team (FLIT) NATO - North Atlantic Treaty Organization Brussels NATO Grade G6",
    "first_seen": "2026-12-22",
    "old_data": false
-  },
-  {
-   "title": "Shelter Associate UNHCR - United Nations High Commissioner for Refugees Aleppo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support",
-   "link": "https://www.impactpool.org/jobs/1254121",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "reasons": [
-    "shelter"
-   ],
-   "deadline": "",
-   "status": "NOT ELIGIBLE",
-   "why": "local post outside BiH",
-   "snippet": "Shelter Associate UNHCR - United Nations High Commissioner for Refugees Aleppo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support",
-   "first_seen": "2026-12-16",
-   "old_data": false
   }
  ],
  "sources": {
   "UNDP": {
    "status": "OK",
-   "items": 135,
-   "matches": 23,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 143,
+   "matches": 24,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7740,7 +7708,7 @@
    "status": "OK",
    "items": 43,
    "matches": 4,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7748,9 +7716,9 @@
   },
   "UN Women": {
    "status": "OK",
-   "items": 41,
+   "items": 42,
    "matches": 7,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7758,9 +7726,9 @@
   },
   "IOM": {
    "status": "OK",
-   "items": 188,
-   "matches": 35,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 186,
+   "matches": 36,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "fix": "",
@@ -7768,9 +7736,9 @@
   },
   "Save the Children": {
    "status": "OK",
-   "items": 86,
-   "matches": 16,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 90,
+   "matches": 17,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "hcri.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7781,16 +7749,16 @@
    "items": 0,
    "matches": 0,
    "last_ok": "2026-12-01 02:18 UTC",
-   "fails_in_a_row": 41,
+   "fails_in_a_row": 42,
    "detail": "HTTPError: HTTP Error 429: Too Many Requests",
    "fix": "Open Manual to confirm the site works in a browser, then send this line for repair.",
    "manual": "https://wfp.wd3.myworkdayjobs.com/job_openings"
   },
   "UNICEF": {
    "status": "OK",
-   "items": 229,
-   "matches": 174,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 228,
+   "matches": 173,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "fix": "",
@@ -7798,9 +7766,9 @@
   },
   "UN Careers": {
    "status": "OK",
-   "items": 501,
+   "items": 519,
    "matches": 33,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.un.org/jobfeed",
    "fix": "",
@@ -7808,9 +7776,9 @@
   },
   "UNOPS": {
    "status": "OK",
-   "items": 100,
+   "items": 101,
    "matches": 34,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://rss.careers.unops.org/",
    "fix": "",
@@ -7820,7 +7788,7 @@
    "status": "OK",
    "items": 32,
    "matches": 2,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unido.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7830,7 +7798,7 @@
    "status": "OK",
    "items": 50,
    "matches": 4,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unesco.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7840,7 +7808,7 @@
    "status": "OK",
    "items": 36,
    "matches": 8,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7848,9 +7816,9 @@
   },
   "World Bank": {
    "status": "OK",
-   "items": 100,
+   "items": 104,
    "matches": 9,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "worldbankgroup.csod.com",
    "fix": "",
@@ -7860,7 +7828,7 @@
    "status": "OK",
    "items": 0,
    "matches": 0,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "erecruitment.eib.org",
    "fix": "",
@@ -7870,7 +7838,7 @@
    "status": "OK",
    "items": 20,
    "matches": 0,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://vacancies.osce.org/latest-jobs",
    "fix": "",
@@ -7880,7 +7848,7 @@
    "status": "OK",
    "items": 7,
    "matches": 1,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://talents.coe.int/en_GB/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "fix": "",
@@ -7891,7 +7859,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 85,
+   "fails_in_a_row": 86,
    "detail": "RuntimeError: 0 job IDs on the list pages (layout changed or built by JavaScript) ",
    "fix": "Page layout changed or needs JavaScript. Open Manual; update job_link_contains or set \"off\": true.",
    "manual": "https://jobs.giz.de/index.php?ac=search_result&language=2"
@@ -7901,7 +7869,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 85,
+   "fails_in_a_row": 86,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs"
@@ -7911,7 +7879,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 85,
+   "fails_in_a_row": 86,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
@@ -7919,8 +7887,8 @@
   "Impactpool": {
    "status": "OK",
    "items": 40,
-   "matches": 26,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "matches": 25,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.impactpool.org/search?q=construction",
    "fix": "",
@@ -7931,16 +7899,16 @@
    "items": 0,
    "matches": 0,
    "last_ok": "2026-12-23 06:07 UTC",
-   "fails_in_a_row": 1,
+   "fails_in_a_row": 2,
    "detail": "RuntimeError: https://www.devex.com/jobs/feed.rss: 0 vacancies recognised",
    "fix": "Page layout changed or needs JavaScript. Open Manual; update job_link_contains or set \"off\": true.",
    "manual": "https://www.devex.com/jobs/search?query=construction"
   },
   "Klix Posao": {
    "status": "OK",
-   "items": 27,
-   "matches": 2,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 26,
+   "matches": 1,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://posao.klix.ba/oglasi",
    "fix": "",
@@ -7948,9 +7916,9 @@
   },
   "MojPosao": {
    "status": "OK",
-   "items": 91,
-   "matches": 5,
-   "last_ok": "2026-12-23 13:55 UTC",
+   "items": 88,
+   "matches": 3,
+   "last_ok": "2026-12-23 23:03 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.mojposao.ba/pretraga-poslova?sortBy=adtype",
    "fix": "",
