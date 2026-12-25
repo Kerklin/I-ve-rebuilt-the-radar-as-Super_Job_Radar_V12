@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 06:11 UTC",
+ "updated": "2026-12-25 13:55 UTC",
  "jobs": [
   {
    "title": "SDG Integration Analyst",
@@ -2536,7 +2536,7 @@
   },
   {
    "title": "Specijalista za tehničku nabavku (m/ž)/Procurement Engineer (m/f)",
-   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 80,
@@ -4896,6 +4896,42 @@
    "old_data": false
   },
   {
+   "title": "Project Management Support Senior Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5656",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "reasons": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Officer",
+   "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
+   "title": "Project Management Support Senior Assistant",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5658",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 35,
+   "track": "project_management",
+   "reasons": [
+    "project management",
+    "+senior"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Senior Assistant",
+   "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
    "title": "Lead Infrastructure Finance Specialist",
    "link": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39859?c=worldbankgroup",
    "source": "World Bank",
@@ -5442,6 +5478,23 @@
    "old_data": false
   },
   {
+   "title": "Project Management Support Officer",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5657",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 30,
+   "track": "project_management",
+   "reasons": [
+    "project management"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Project Management Support Officer",
+   "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
    "title": "Data Engineer",
    "link": "https://careers.unops.org/careersmarketplace/JobDetail/5610",
    "source": "UNOPS",
@@ -5507,23 +5560,6 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Programme Coordinator (Culture)",
    "first_seen": "2026-12-22",
-   "old_data": false
-  },
-  {
-   "title": "Associate, Quality Engineer - Corporate Functions",
-   "link": "https://jobs.ebrd.com/job/Sofia-Associate%2C-Quality-Engineer-Corporate-Functions/1404423333/",
-   "source": "EBRD",
-   "origin": "EBRD",
-   "score": 30,
-   "track": "construction",
-   "reasons": [
-    "engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Associate, Quality Engineer - Corporate Functions",
-   "first_seen": "2026-12-19",
    "old_data": false
   },
   {
@@ -5833,37 +5869,20 @@
    "old_data": false
   },
   {
-   "title": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "link": "https://www.impactpool.org/jobs/1252583",
+   "title": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "link": "https://www.impactpool.org/jobs/1251095",
    "source": "Impactpool",
    "origin": "Impactpool",
    "score": 30,
    "track": "construction",
    "reasons": [
-    "civil engineer"
+    "engineer"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "Operations Officer (Civil Engineer) CDB - Caribbean Development Bank Barbados 20",
-   "first_seen": "2026-12-24",
-   "old_data": false
-  },
-  {
-   "title": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "link": "https://www.impactpool.org/jobs/1248079",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 30,
-   "track": "construction",
-   "reasons": [
-    "civil engineer"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "TEMPORARY POST - Civil Engineer- SOFCOM NATO - North Atlantic Treaty Organization Mons NATO Grade G17",
-   "first_seen": "2026-12-24",
+   "snippet": "Electrical Project Engineer (EN-EL-CS-2026-187-GRAP) CERN - European Organization for Nuclear Research Geneva Mid",
+   "first_seen": "2026-12-25",
    "old_data": false
   },
   {
@@ -5918,6 +5937,23 @@
    "old_data": false
   },
   {
+   "title": "Geodetski inženjer - Geodetski tehničar (m/ž)",
+   "link": "https://posao.klix.ba/oglasi/geodetski-inzenjer-geodetski-tehnicar-mz-duljevic/11374",
+   "source": "Klix Posao",
+   "origin": "Klix Posao",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "inženjer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Geodetski inženjer - Geodetski tehničar (m/ž)",
+   "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
    "title": "Pomoćni radnik na održavanju odvoda (m)",
    "link": "https://posao.klix.ba/oglasi/pomocni-radnik-na-odrzavanju-odvoda-m-moj-komunalac/11346",
    "source": "Klix Posao",
@@ -5935,8 +5971,25 @@
    "old_data": false
   },
   {
+   "title": "Fasadni inženjer (m/ž)",
+   "link": "https://www.mojposao.ba/posao/883db5c2-0065-11f2-9e57-42010a9c001c/fasadni-inzenjer-mz?source=search_results&jmSearchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchSource=jobmatching",
+   "source": "MojPosao",
+   "origin": "MojPosao",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "inženjer"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Fasadni inženjer (m/ž)",
+   "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
    "title": "Referent nabavke (m/ž)",
-   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5953,7 +6006,7 @@
   },
   {
    "title": "Metalurg / mašinski inženjer – rukovodilac procesa topljenja i livenja (m/ž)",
-   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5970,7 +6023,7 @@
   },
   {
    "title": "Serviser građevinske opreme i mehanizacije",
-   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchId=e6522a78-7837-47bd-86a0-8459a8c2bf4d&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchId=cb8449ef-6e90-41de-b191-fe4b28eaba9a&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -7425,7 +7478,7 @@
    "status": "OK",
    "items": 125,
    "matches": 19,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7433,9 +7486,9 @@
   },
   "UNFPA": {
    "status": "OK",
-   "items": 49,
+   "items": 47,
    "matches": 4,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7445,7 +7498,7 @@
    "status": "OK",
    "items": 38,
    "matches": 4,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7453,9 +7506,9 @@
   },
   "IOM": {
    "status": "OK",
-   "items": 191,
+   "items": 190,
    "matches": 40,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "fix": "",
@@ -7465,7 +7518,7 @@
    "status": "OK",
    "items": 98,
    "matches": 19,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "hcri.fa.em2.oraclecloud.com",
    "fix": "",
@@ -7476,7 +7529,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "2026-12-01 02:18 UTC",
-   "fails_in_a_row": 46,
+   "fails_in_a_row": 47,
    "detail": "HTTPError: HTTP Error 429: Too Many Requests",
    "fix": "Open Manual to confirm the site works in a browser, then send this line for repair.",
    "manual": "https://wfp.wd3.myworkdayjobs.com/job_openings"
@@ -7485,7 +7538,7 @@
    "status": "OK",
    "items": 214,
    "matches": 161,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "fix": "",
@@ -7495,7 +7548,7 @@
    "status": "OK",
    "items": 490,
    "matches": 33,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.un.org/jobfeed",
    "fix": "",
@@ -7503,9 +7556,9 @@
   },
   "UNOPS": {
    "status": "OK",
-   "items": 105,
-   "matches": 35,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "items": 108,
+   "matches": 38,
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://rss.careers.unops.org/",
    "fix": "",
@@ -7515,7 +7568,7 @@
    "status": "OK",
    "items": 32,
    "matches": 2,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unido.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7525,7 +7578,7 @@
    "status": "OK",
    "items": 50,
    "matches": 4,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unesco.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7533,9 +7586,9 @@
   },
   "EBRD": {
    "status": "OK",
-   "items": 38,
-   "matches": 8,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "items": 36,
+   "matches": 6,
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -7545,7 +7598,7 @@
    "status": "OK",
    "items": 102,
    "matches": 7,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "worldbankgroup.csod.com",
    "fix": "",
@@ -7555,7 +7608,7 @@
    "status": "OK",
    "items": 0,
    "matches": 0,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "erecruitment.eib.org",
    "fix": "",
@@ -7565,7 +7618,7 @@
    "status": "OK",
    "items": 20,
    "matches": 0,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://vacancies.osce.org/latest-jobs",
    "fix": "",
@@ -7575,7 +7628,7 @@
    "status": "OK",
    "items": 7,
    "matches": 1,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://talents.coe.int/en_GB/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "fix": "",
@@ -7586,7 +7639,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 90,
+   "fails_in_a_row": 91,
    "detail": "RuntimeError: 0 job IDs on the list pages (layout changed or built by JavaScript) ",
    "fix": "Page layout changed or needs JavaScript. Open Manual; update job_link_contains or set \"off\": true.",
    "manual": "https://jobs.giz.de/index.php?ac=search_result&language=2"
@@ -7596,7 +7649,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 90,
+   "fails_in_a_row": 91,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs"
@@ -7606,7 +7659,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 90,
+   "fails_in_a_row": 91,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
@@ -7614,8 +7667,8 @@
   "Impactpool": {
    "status": "OK",
    "items": 40,
-   "matches": 26,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "matches": 25,
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.impactpool.org/search?q=construction",
    "fix": "",
@@ -7625,7 +7678,7 @@
    "status": "OK",
    "items": 20,
    "matches": 5,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.devex.com/jobs/feed.rss",
    "fix": "",
@@ -7633,9 +7686,9 @@
   },
   "Klix Posao": {
    "status": "OK",
-   "items": 23,
-   "matches": 1,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "items": 20,
+   "matches": 2,
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://posao.klix.ba/oglasi",
    "fix": "",
@@ -7644,8 +7697,8 @@
   "MojPosao": {
    "status": "OK",
    "items": 90,
-   "matches": 4,
-   "last_ok": "2026-12-25 06:11 UTC",
+   "matches": 5,
+   "last_ok": "2026-12-25 13:55 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.mojposao.ba/pretraga-poslova?sortBy=adtype",
    "fix": "",
