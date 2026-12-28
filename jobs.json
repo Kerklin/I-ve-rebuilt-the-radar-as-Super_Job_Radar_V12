@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 06:45 UTC",
+ "updated": "2026-12-28 22:33 UTC",
  "jobs": [
   {
    "title": "Project Assistant, Support to HIV and Building Resilient and Sustainable Systems for Health/Social Services Facilities (Open to internal and external applicants)",
@@ -829,6 +829,28 @@
    "old_data": false
   },
   {
+   "title": "Coordinator of Development Partners Group (DPG) Secretariat [Open to internal and external applicants]",
+   "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38830/",
+   "source": "UNDP",
+   "origin": "UNDP",
+   "score": 70,
+   "track": "project_management",
+   "reasons": [
+    "coordinator",
+    "implementation",
+    "planning",
+    "contracts",
+    "+senior",
+    "+specialist"
+   ],
+   "deadline": "2027-01-05",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Dar es Salaam, Tanzania Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and f",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Procurement Associate – Pharmaceutical (Oncology), DS - Tashkent, National Position",
    "link": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38723/",
    "source": "UNDP",
@@ -952,6 +974,27 @@
    "why": "no blocker found",
    "snippet": "Nuku'Alofa, Tonga Tiered Approach In line with the commitment to safeguard capacity and support personnel already in the Organization, a majority of UNDP UNCDF/UNV vacancies are advertised using a tiered application process whereby: Tier 0 : UNDP/UNCDF/UNV IP staff holding permanent (PA) and fixed-t",
    "first_seen": "2026-12-15",
+   "old_data": false
+  },
+  {
+   "title": "Senior Project Associate (Capacity Building)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24776/",
+   "source": "IOM",
+   "origin": "IOM",
+   "score": 65,
+   "track": "project_management",
+   "reasons": [
+    "building",
+    "coordinator",
+    "implementation",
+    "programme manager",
+    "+senior"
+   ],
+   "deadline": "2027-01-10",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Tripoli, Libya Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of a",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -1218,6 +1261,25 @@
    "old_data": false
   },
   {
+   "title": "Procurement Officer (Temporary)",
+   "link": "https://careers.un.org/jobSearchDescription/291136?language=en",
+   "source": "UN Careers",
+   "origin": "UN Careers",
+   "score": 50,
+   "track": "procurement_contracts",
+   "reasons": [
+    "procurement",
+    "supply",
+    "+p-3"
+   ],
+   "deadline": "2027-01-10",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Level : P-3 Job ID : 291136 Job Network : Logistics, Transportation and Supply Chain Job Family : Procurement Department/Office : United Nations Office at Vienna Duty Station : VIENNA Staffing Exercise : undefined Recruitment Type : Temporary Opportunities Posted Date : 12/28/2026 00:00:00 AM (New Y",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Procurement Officer (Head, Asia Procurement Hub)",
    "link": "https://careers.un.org/jobSearchDescription/290674?language=en",
    "source": "UN Careers",
@@ -1406,6 +1468,26 @@
    "why": "no blocker found",
    "snippet": "Tunis, Tunisia Based in Tunis, the National Public Health Officer will support the implementation, coordination and monitoring of public health programmes within IOM Tunisia’s Migration Health portfolio, with a particular focus on the EU-funded project (2026–2029). The position will contribute to st",
    "first_seen": "2026-12-18",
+   "old_data": false
+  },
+  {
+   "title": "Social Worker",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24444/",
+   "source": "IOM",
+   "origin": "IOM",
+   "score": 40,
+   "track": "project_management",
+   "reasons": [
+    "coordinator",
+    "implementation",
+    "monitoring",
+    "facilities"
+   ],
+   "deadline": "2027-01-03",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Kos Island, Greece Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit ",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -1694,6 +1776,42 @@
    "old_data": false
   },
   {
+   "title": "Social Worker (Parental Cover)",
+   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24284/",
+   "source": "IOM",
+   "origin": "IOM",
+   "score": 30,
+   "track": "project_management",
+   "reasons": [
+    "coordinator",
+    "implementation",
+    "monitoring"
+   ],
+   "deadline": "2027-01-03",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Pyrgos, Greece Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of a",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
+   "title": "Consultant - Implementation of CITES in Guinea",
+   "link": "https://careers.un.org/jobSearchDescription/289039?language=en",
+   "source": "UN Careers",
+   "origin": "UN Careers",
+   "score": 30,
+   "track": "project_management",
+   "reasons": [
+    "implementation"
+   ],
+   "deadline": "2027-01-06",
+   "status": "OK",
+   "why": "no blocker found",
+   "snippet": "Level : CON Job ID : 289039 Job Network : Job Family : Environmental Affairs Department/Office : United Nations Environment Programme Duty Station : GENEVA Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/28/2026 00:00:00 AM (New York time) Deadline : 01/06/2027 23:59:59 ",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Area Child Rights, Policy, Advocacy and Campaigns (CPAC) Coordinator",
    "link": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18150/",
    "source": "Save the Children",
@@ -1773,7 +1891,7 @@
     "implementation",
     "+senior"
    ],
-   "deadline": "2026-12-29",
+   "deadline": "2027-01-05",
    "status": "OK",
    "why": "no blocker found",
    "snippet": "Kingston, Jamaica Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit o",
@@ -2150,30 +2268,6 @@
    "old_data": false
   },
   {
-   "title": "National Health Management Information and Digital Health System Strengthening Consultant (office based with travel for 12 months)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597694",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 80,
-   "track": "construction",
-   "reasons": [
-    "building",
-    "infrastructure",
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "procurement",
-    "facilities"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-18",
-   "old_data": false
-  },
-  {
    "title": "Batch Recruitment (2 positions): Monitoring Officer (Last Mile Supply Monitoring Solution), P-2, Temporary Position, 364 days, Copenhagen, Denmark",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597640",
    "source": "UNICEF",
@@ -2243,7 +2337,7 @@
   },
   {
    "title": "Specijalista za tehničku nabavku (m/ž)/Procurement Engineer (m/f)",
-   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/495a47f9-f930-11f1-9e57-42010a9c001c/specijalista-za-tehnicku-nabavku-mzprocurement-engineer-mf?source=search_results&jmSearchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 80,
@@ -2306,6 +2400,72 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-08",
+   "old_data": false
+  },
+  {
+   "title": "Programme Monitoring and MICS Plus Consultant, Tripoli, Libya (office-based / on-site), 6 months",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597824",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 70,
+   "track": "project_management",
+   "reasons": [
+    "building",
+    "works",
+    "monitoring",
+    "implementation",
+    "planning"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Programme Monitoring and MICS Plus Consultant, Tripoli, Libya (office-based / on-site), 6 months Contract Duration: 6 months Working arrangement: office-based / on-site UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their poten",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
+   "title": "Programme Manager (Risk Management), (P-4), FT, #00118484, Aden, Yemen, ECAMENA",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597812",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 70,
+   "track": "project_management",
+   "reasons": [
+    "works",
+    "programme manager",
+    "monitoring",
+    "planning",
+    "+p-4"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
+   "title": "Child Protection Specialist (Adolescent Girls), P-3, TA (364 days), #139731, Suva, Fiji - APR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597821",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 70,
+   "track": "project_management",
+   "reasons": [
+    "building",
+    "works",
+    "implementation",
+    "monitoring",
+    "planning",
+    "+remote",
+    "+p-3",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -2521,6 +2681,28 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Shelter & Settlements and Infrastructure Advisor DRC - Danish Refugee Council Copenhagen Senior - Senior level",
    "first_seen": "2026-12-18",
+   "old_data": false
+  },
+  {
+   "title": "Health Manager (P-4), FT, #00120901, Maputo, Mozambique, (ESAR)",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597822",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 60,
+   "track": "project_management",
+   "reasons": [
+    "building",
+    "works",
+    "implementation",
+    "monitoring",
+    "planning",
+    "+p-4"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -2834,6 +3016,24 @@
    "old_data": false
   },
   {
+   "title": "Project Manager (Infrastructure)",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5636",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 60,
+   "track": "construction",
+   "reasons": [
+    "infrastructure",
+    "project manager"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Project Manager (Infrastructure)",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Project Manager (Implementation)",
    "link": "https://careers.unops.org/careersmarketplace/JobDetail/5595",
    "source": "UNOPS",
@@ -2960,21 +3160,25 @@
    "old_data": false
   },
   {
-   "title": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
-   "link": "https://www.impactpool.org/jobs/1207655",
-   "source": "Impactpool",
-   "origin": "Impactpool",
-   "score": 60,
-   "track": "construction",
+   "title": "Education Specialist (NO-3), FT, #94186, Yerevan, Armenia - ECAMENA",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597813",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 55,
+   "track": "project_management",
    "reasons": [
-    "engineer",
-    "monitoring"
+    "building",
+    "works",
+    "implementation",
+    "monitoring",
+    "planning",
+    "+specialist"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "Field Monitoring Engineer CTG - Committed To Good Ukraine Mid - Mid level",
-   "first_seen": "2026-12-27",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -3220,25 +3424,46 @@
    "old_data": false
   },
   {
-   "title": "Resource Mobilization Manager (P-4), FT, #00044779, Sudan O/P to Nairobi, Kenya, East and South Africa Region (ESAR)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597521",
+   "title": "Programme Officer (Nutrition), (NO-1), Temporary (364 days), #00130451, Quito – Ecuador, LACR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597555",
    "source": "UNICEF",
    "origin": "UNICEF",
-   "score": 55,
+   "score": 50,
    "track": "project_management",
    "reasons": [
+    "building",
     "works",
     "implementation",
     "monitoring",
-    "planning",
-    "+p-4",
-    "+senior"
+    "planning"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-11",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
+   "title": "Programme Officer (HACT) (NO-1), FT, #139416, Kyiv, Ukraine - ECAMENA",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597807",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 50,
+   "track": "construction",
+   "reasons": [
+    "building",
+    "works",
+    "implementation",
+    "planning",
+    "+remote",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -3275,28 +3500,6 @@
     "implementation",
     "planning",
     "+p-4"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-23",
-   "old_data": false
-  },
-  {
-   "title": "Re-advertised Documentation of Performance-based Grants for the Philippine Multisectoral Nutrition Project Consultant, Manila, Philippines, 3.5 months, Remote with travel, Nationals",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596651",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 50,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning",
-    "+remote",
-    "+senior"
    ],
    "deadline": "",
    "status": "CHECK",
@@ -3747,22 +3950,23 @@
    "old_data": false
   },
   {
-   "title": "Nutrition Specialist Cluster Coordinator (P-3), TA (364 days), #00139906, Juba (New), South Sudan, East and South Africa Region (ESAR)",
-   "link": "https://www.devex.com/jobs/nutrition-specialist-cluster-coordinator-p-3-ta-364-days-00139906-juba-new-south-sudan-east-and-south-africa-region-esar-2481099",
-   "source": "Devex",
-   "origin": "Devex",
-   "score": 45,
+   "title": "Administrative Officer (NO-1), TA (6 months), #00139957, Ciudad Guayana – Venezuela, LACR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597825",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 40,
    "track": "project_management",
    "reasons": [
-    "coordinator",
-    "+p-3",
-    "+specialist"
+    "works",
+    "implementation",
+    "monitoring",
+    "supply"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "South Sudan | Eastern Africa Mid-level",
-   "first_seen": "2026-12-26",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -3966,46 +4170,6 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-16",
-   "old_data": false
-  },
-  {
-   "title": "Regional Director, Eastern and Southern Africa Region (ESAR), D-2, Nairobi, Kenya",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597475",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 40,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "implementation",
-    "monitoring",
-    "planning"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-25",
-   "old_data": false
-  },
-  {
-   "title": "Chief Nutrition (P-4), FT, #00139504, Aden, Yemen, ECAMENA",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597539",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 40,
-   "track": "construction",
-   "reasons": [
-    "building",
-    "works",
-    "planning",
-    "+p-4"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-14",
    "old_data": false
   },
   {
@@ -4455,6 +4619,26 @@
    "old_data": false
   },
   {
+   "title": "Consultant, Methods Assessment and Francophone Country Support, GPD Bangkok, Thailand, 23 months, Remote with travel",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597806",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "works",
+    "monitoring",
+    "+remote",
+    "+home based"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Contract Duration – 23 months Working arrangement: Home Based with travel UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and pr",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Re-Advertisement: Security Manager, P-4, Fixed Term Position, ECAMENA RO, Amman, Jordan, #00136998",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/592804",
    "source": "UNICEF",
@@ -4738,6 +4922,23 @@
    "why": "deadline not found - open the vacancy",
    "snippet": "Procurement Officer",
    "first_seen": "2026-12-24",
+   "old_data": false
+  },
+  {
+   "title": "Architect",
+   "link": "https://careers.unops.org/careersmarketplace/JobDetail/5604",
+   "source": "UNOPS",
+   "origin": "UNOPS",
+   "score": 30,
+   "track": "architecture_heritage",
+   "reasons": [
+    "architect"
+   ],
+   "deadline": "",
+   "status": "CHECK",
+   "why": "deadline not found - open the vacancy",
+   "snippet": "Architect",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -5200,20 +5401,20 @@
    "old_data": false
   },
   {
-   "title": "Construction Officer (NO-1), FT, #139156, Managua – Nicaragua, LACR",
-   "link": "https://www.devex.com/jobs/construction-officer-no-1-ft-139156-managua-nicaragua-lacr-2481084",
+   "title": "HEAD OF RESIDENT COORDINATOR OFFICE, P4",
+   "link": "https://www.devex.com/jobs/head-of-resident-coordinator-office-p4-2481186",
    "source": "Devex",
    "origin": "Devex",
    "score": 30,
-   "track": "construction",
+   "track": "project_management",
    "reasons": [
-    "construction"
+    "coordinator"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "Nicaragua | Latin America and Caribbean Entry-level",
-   "first_seen": "2026-12-26",
+   "snippet": "Tegucigalpa | Honduras | Latin America and Caribbean Mid-level",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -5234,25 +5435,25 @@
    "old_data": false
   },
   {
-   "title": "Pomoćni radnik na održavanju odvoda (m)",
-   "link": "https://posao.klix.ba/oglasi/pomocni-radnik-na-odrzavanju-odvoda-m-moj-komunalac/11346",
-   "source": "Klix Posao",
-   "origin": "Klix Posao",
+   "title": "Serviser građevinske opreme i mehanizacije",
+   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchSource=jobmatching",
+   "source": "MojPosao",
+   "origin": "MojPosao",
    "score": 30,
-   "track": "facilities",
+   "track": "construction",
    "reasons": [
-    "održavanju"
+    "građevinske"
    ],
    "deadline": "",
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
-   "snippet": "Pomoćni radnik na održavanju odvoda (m)",
-   "first_seen": "2026-12-23",
+   "snippet": "Serviser građevinske opreme i mehanizacije",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
    "title": "Fasadni inženjer (m/ž)",
-   "link": "https://www.mojposao.ba/posao/883db5c2-0065-11f2-9e57-42010a9c001c/fasadni-inzenjer-mz?source=search_results&jmSearchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/883db5c2-0065-11f2-9e57-42010a9c001c/fasadni-inzenjer-mz?source=search_results&jmSearchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5269,7 +5470,7 @@
   },
   {
    "title": "Referent nabavke (m/ž)",
-   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/523d88d0-fe11-11f1-9e57-42010a9c001c/referent-nabavke-mz?source=search_results&jmSearchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5286,7 +5487,7 @@
   },
   {
    "title": "Metalurg / mašinski inženjer – rukovodilac procesa topljenja i livenja (m/ž)",
-   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchSource=jobmatching",
+   "link": "https://www.mojposao.ba/posao/b8c3afc9-fd41-11f1-9e57-42010a9c001c/metalurg--masinski-inzenjer-%E2%80%93-rukovodilac-procesa-topljenja-i-livenja-mz?source=search_results&jmSearchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchId=e520c4b1-4dd1-477a-a6db-8742435aff26&searchSource=jobmatching",
    "source": "MojPosao",
    "origin": "MojPosao",
    "score": 30,
@@ -5298,23 +5499,6 @@
    "status": "CHECK",
    "why": "deadline not found - open the vacancy",
    "snippet": "Metalurg / mašinski inženjer – rukovodilac procesa topljenja i livenja (m/ž)",
-   "first_seen": "2026-12-28",
-   "old_data": false
-  },
-  {
-   "title": "Serviser građevinske opreme i mehanizacije",
-   "link": "https://www.mojposao.ba/posao/72211fbe-ff8c-11f1-9e57-42010a9c001c/serviser-gradjevinske-opreme-i-mehanizacije?source=search_results&jmSearchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchId=b48c4e29-935d-4021-9d6e-86dd4d7eb572&searchSource=jobmatching",
-   "source": "MojPosao",
-   "origin": "MojPosao",
-   "score": 30,
-   "track": "construction",
-   "reasons": [
-    "građevinske"
-   ],
-   "deadline": "",
-   "status": "CHECK",
-   "why": "deadline not found - open the vacancy",
-   "snippet": "Serviser građevinske opreme i mehanizacije",
    "first_seen": "2026-12-28",
    "old_data": false
   },
@@ -5594,6 +5778,30 @@
    "old_data": false
   },
   {
+   "title": "WASH Specialist (System Strengthening & Resilience), (NO-3), FT, #137826, Kathmandu, Nepal (Open to nationals of Nepal) - APR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597820",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 75,
+   "track": "project_management",
+   "reasons": [
+    "works",
+    "implementation",
+    "monitoring",
+    "planning",
+    "supply",
+    "water supply",
+    "+no-c",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Batch recruitment for 5 positions: Programme Associates (G-6), Fixed term, Ha Noi - Viet Nam, APR (for Vietnamese National)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597755",
    "source": "UNICEF",
@@ -5615,6 +5823,30 @@
    "why": "local post outside BiH",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-22",
+   "old_data": false
+  },
+  {
+   "title": "Administrative Associate (G-6), FT, #00139238, Yaounde, Cameroon, West and Central Africa Region (WCAR)",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597556",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 75,
+   "track": "project_management",
+   "reasons": [
+    "works",
+    "monitoring",
+    "planning",
+    "project management",
+    "contracts",
+    "procurement",
+    "premises",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -5901,6 +6133,28 @@
    "old_data": false
   },
   {
+   "title": "Operations Associate (G-6), FT, #00133039, Maroua, Cameroon, WCAR",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597547",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 60,
+   "track": "procurement_contracts",
+   "reasons": [
+    "works",
+    "monitoring",
+    "contracts",
+    "procurement",
+    "supply",
+    "facilities management"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Re-advertisement: Adolescent Development Officer, NO-2, Fixed Term Position, Bangkok, Thailand, #00092273 (Open for Thai Nationals Only)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595763",
    "source": "UNICEF",
@@ -6176,6 +6430,27 @@
    "old_data": false
   },
   {
+   "title": "People and Culture Associate (G-6), Fixed Term Appointment, People & Culture, PFP, Rome, Italy, #00134121 (Open to EU Citizens or Valid Italian Work Permit Holders)",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597809",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 45,
+   "track": "project_management",
+   "reasons": [
+    "works",
+    "monitoring",
+    "planning",
+    "procurement",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Re-Advertisement: Nutrition Specialist, NO-3, Fixed Term Position, Ethiopia, Addis Ababa, Ethiopia, #00046839 (For Ethiopian Nationals only)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596971",
    "source": "UNICEF",
@@ -6271,26 +6546,6 @@
    "old_data": false
   },
   {
-   "title": "Executive Associate (G-6), FT, #001139, Addis Ababa – Ethiopia (ESAR)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597754",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 40,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "monitoring",
-    "planning",
-    "procurement"
-   ],
-   "deadline": "",
-   "status": "NOT ELIGIBLE",
-   "why": "local post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-22",
-   "old_data": false
-  },
-  {
    "title": "People & Culture Assistant (G-5), FT, #139445, Ha Noi, Viet Nam - APR (For Vietnamese Nationals)",
    "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597778",
    "source": "UNICEF",
@@ -6328,26 +6583,6 @@
    "why": "local post outside BiH",
    "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
    "first_seen": "2026-12-21",
-   "old_data": false
-  },
-  {
-   "title": "INTERNAL EXTERNAL Readvertisement: Partnerships Officer (High Value), Jakarta, Indonesia, Temporary Appointment (138306)",
-   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/595152",
-   "source": "UNICEF",
-   "origin": "UNICEF",
-   "score": 40,
-   "track": "project_management",
-   "reasons": [
-    "works",
-    "implementation",
-    "monitoring",
-    "maintenance"
-   ],
-   "deadline": "",
-   "status": "NOT ELIGIBLE",
-   "why": "local post outside BiH",
-   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
-   "first_seen": "2026-12-14",
    "old_data": false
   },
   {
@@ -6469,25 +6704,6 @@
    "old_data": false
   },
   {
-   "title": "Project Assistant – Immigration and Border Governance (IBG) (G-4)",
-   "link": "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24575/",
-   "source": "IOM",
-   "origin": "IOM",
-   "score": 30,
-   "track": "project_management",
-   "reasons": [
-    "building",
-    "implementation",
-    "monitoring"
-   ],
-   "deadline": "2026-12-28",
-   "status": "NOT ELIGIBLE",
-   "why": "local post outside BiH",
-   "snippet": "Beirut, Lebanon Introduction Established in 1951, IOM is a Related Organization of the United Nations and the leading UN agency in the field of migration. Working closely with governmental, intergovernmental and non-governmental partners, IOM promotes humane and orderly migration for the benefit of ",
-   "first_seen": "2026-12-14",
-   "old_data": false
-  },
-  {
    "title": "National Consultant for the delivery of training workshops on Alternative Low-GWP Substances and Energy Efficiency in the RAC Sector for Peru",
    "link": "https://careers.un.org/jobSearchDescription/290638?language=en",
    "source": "UN Careers",
@@ -6536,6 +6752,26 @@
    "why": "local post outside BiH",
    "snippet": "Level : CON Job ID : 291111 Job Network : Job Family : Statistics Department/Office : Department of Economic and Social Affairs Duty Station : NEW YORK Staffing Exercise : undefined Recruitment Type : Consultant Posted Date : 12/25/2026 00:00:00 AM (New York time) Deadline : 01/06/2027 23:59:59 PM (",
    "first_seen": "2026-12-25",
+   "old_data": false
+  },
+  {
+   "title": "Temporary Appointment: Sr Administrative & Finance Associate (Process Support), G-7, (364 days), Global Shared Services Centre, Budapest, Hungary, #00139938 (Open to EU citizens / Valid Hungarian Work",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/597810",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "works",
+    "procurement",
+    "+senior",
+    "+specialist"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and proud of what we do for as long as we are needed. Promoting the rights of ev",
+   "first_seen": "2026-12-28",
    "old_data": false
   },
   {
@@ -6596,6 +6832,26 @@
    "old_data": false
   },
   {
+   "title": "National Consultant- Development of Training Modules for Child Development Workers and Kindergarten to Grade 3 Teachers on Supporting Children Diagnosed with difficulties, Education section, Manila, 4",
+   "link": "https://careers.pageuppeople.com/671/cw/en-us/job/596340",
+   "source": "UNICEF",
+   "origin": "UNICEF",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "works",
+    "implementation",
+    "+home-based",
+    "+home based"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "Contract Duration – 4.4 months Working arrangement: Home Based with travel UNICEF works in over 190 countries and territories to save children’s lives, defend their rights, and help them fulfill their potential, from early childhood through adolescence. At UNICEF, we are committed, passionate, and p",
+   "first_seen": "2026-12-28",
+   "old_data": false
+  },
+  {
    "title": "Project Engineer MFO - Multinational Force & Observers Sharm el-Sheikh Grade 5 – Locally recruited position – Contract Hire Civilian (CHC) - Mid level",
    "link": "https://www.impactpool.org/jobs/1254269",
    "source": "Impactpool",
@@ -6645,14 +6901,31 @@
    "snippet": "National Consultant- Field Operations and Infrastructure IOM - International Organization for Migration Burundi UG - Ungraded",
    "first_seen": "2026-12-24",
    "old_data": false
+  },
+  {
+   "title": "Closing tomorrow: Shelter Associate UNHCR - United Nations High Commissioner for Refugees Aleppo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative supp",
+   "link": "https://www.impactpool.org/jobs/1254121",
+   "source": "Impactpool",
+   "origin": "Impactpool",
+   "score": 30,
+   "track": "construction",
+   "reasons": [
+    "shelter"
+   ],
+   "deadline": "",
+   "status": "NOT ELIGIBLE",
+   "why": "local post outside BiH",
+   "snippet": "Closing tomorrow: Shelter Associate UNHCR - United Nations High Commissioner for Refugees Aleppo GS-6, General Service - No need for Higher Education - Locally recruited position - Administrative support",
+   "first_seen": "2026-12-28",
+   "old_data": false
   }
  ],
  "sources": {
   "UNDP": {
    "status": "OK",
-   "items": 116,
-   "matches": 18,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 124,
+   "matches": 19,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -6660,9 +6933,9 @@
   },
   "UNFPA": {
    "status": "OK",
-   "items": 46,
+   "items": 53,
    "matches": 4,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -6670,9 +6943,9 @@
   },
   "UN Women": {
    "status": "OK",
-   "items": 32,
+   "items": 33,
    "matches": 1,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "estm.fa.em2.oraclecloud.com",
    "fix": "",
@@ -6680,9 +6953,9 @@
   },
   "IOM": {
    "status": "OK",
-   "items": 172,
-   "matches": 35,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 176,
+   "matches": 37,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com",
    "fix": "",
@@ -6690,9 +6963,9 @@
   },
   "Save the Children": {
    "status": "OK",
-   "items": 97,
+   "items": 96,
    "matches": 20,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "hcri.fa.em2.oraclecloud.com",
    "fix": "",
@@ -6703,16 +6976,16 @@
    "items": 0,
    "matches": 0,
    "last_ok": "2026-12-01 02:18 UTC",
-   "fails_in_a_row": 55,
+   "fails_in_a_row": 56,
    "detail": "HTTPError: HTTP Error 429: Too Many Requests",
    "fix": "Open Manual to confirm the site works in a browser, then send this line for repair.",
    "manual": "https://wfp.wd3.myworkdayjobs.com/job_openings"
   },
   "UNICEF": {
    "status": "OK",
-   "items": 187,
-   "matches": 142,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 199,
+   "matches": 150,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.pageuppeople.com/671/cw/en/rss",
    "fix": "",
@@ -6720,9 +6993,9 @@
   },
   "UN Careers": {
    "status": "OK",
-   "items": 432,
-   "matches": 29,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 459,
+   "matches": 31,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.un.org/jobfeed",
    "fix": "",
@@ -6730,9 +7003,9 @@
   },
   "UNOPS": {
    "status": "OK",
-   "items": 91,
-   "matches": 31,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 93,
+   "matches": 33,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://rss.careers.unops.org/",
    "fix": "",
@@ -6742,7 +7015,7 @@
    "status": "OK",
    "items": 30,
    "matches": 2,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unido.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -6752,7 +7025,7 @@
    "status": "OK",
    "items": 50,
    "matches": 4,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://careers.unesco.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -6762,7 +7035,7 @@
    "status": "OK",
    "items": 36,
    "matches": 6,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://jobs.ebrd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
    "fix": "",
@@ -6772,7 +7045,7 @@
    "status": "OK",
    "items": 98,
    "matches": 6,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "worldbankgroup.csod.com",
    "fix": "",
@@ -6782,7 +7055,7 @@
    "status": "OK",
    "items": 0,
    "matches": 0,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "erecruitment.eib.org",
    "fix": "",
@@ -6792,7 +7065,7 @@
    "status": "OK",
    "items": 18,
    "matches": 0,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://vacancies.osce.org/latest-jobs",
    "fix": "",
@@ -6802,7 +7075,7 @@
    "status": "OK",
    "items": 7,
    "matches": 1,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://talents.coe.int/en_GB/careersmarketplace/SearchJobs/feed/?listFilterMode=1&jobRecordsPerPage=200",
    "fix": "",
@@ -6813,7 +7086,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 99,
+   "fails_in_a_row": 100,
    "detail": "RuntimeError: 0 job IDs on the list pages (layout changed or built by JavaScript) ",
    "fix": "Page layout changed or needs JavaScript. Open Manual; update job_link_contains or set \"off\": true.",
    "manual": "https://jobs.giz.de/index.php?ac=search_result&language=2"
@@ -6823,7 +7096,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 99,
+   "fails_in_a_row": 100,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs"
@@ -6833,7 +7106,7 @@
    "items": 0,
    "matches": 0,
    "last_ok": "never",
-   "fails_in_a_row": 99,
+   "fails_in_a_row": 100,
    "detail": "add the repository secret RELIEFWEB_APPNAME (see README, section ReliefWeb)",
    "fix": "See README > ReliefWeb (5 minutes, once).",
    "manual": "https://reliefweb.int/jobs?search=country.exact:%22Bosnia%20and%20Herzegovina%22"
@@ -6842,7 +7115,7 @@
    "status": "OK",
    "items": 40,
    "matches": 26,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.impactpool.org/search?q=construction",
    "fix": "",
@@ -6851,8 +7124,8 @@
   "Devex": {
    "status": "OK",
    "items": 20,
-   "matches": 2,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "matches": 1,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.devex.com/jobs/feed.rss",
    "fix": "",
@@ -6860,9 +7133,9 @@
   },
   "Klix Posao": {
    "status": "OK",
-   "items": 21,
-   "matches": 2,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "items": 20,
+   "matches": 1,
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://posao.klix.ba/oglasi",
    "fix": "",
@@ -6872,7 +7145,7 @@
    "status": "OK",
    "items": 90,
    "matches": 5,
-   "last_ok": "2026-12-28 06:45 UTC",
+   "last_ok": "2026-12-28 22:33 UTC",
    "fails_in_a_row": 0,
    "detail": "https://www.mojposao.ba/pretraga-poslova?sortBy=adtype",
    "fix": "",
